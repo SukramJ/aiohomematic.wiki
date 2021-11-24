@@ -1,0 +1,65 @@
+State 24.11.2021
+
+Climate:
+- BC-RT-TRX-CyG*
+- BC-RT-TRX-CyN*
+- BC-TC-C-WM*
+- HM-CC-RT-DN*
+- HM-CC-TC
+- HM-CC-VG-1
+- HM-TC-IT-WM-W-EU
+- HmIP-BWTH*
+- HmIP-eTRV*
+- HmIP-HEATING
+- HmIP-STHD
+- HmIP-WTH*
+- HmIPW-STHD
+- HmIPW-WTH*
+- Thermostat AA*
+- ZEL STG RM FWT
+
+Cover:
+- HmIP-BROLL
+- HmIP-FROLL
+- HmIP-BBL
+- HmIP-FBL
+- HmIP-HDM1
+- HmIP-DRBLI4
+- HmIPW-DRBL4
+- HM-LC-Bl1*
+- HM-LC-Ja1PBU-FM
+- ZEL STG RM FEP 230V
+- 263 146
+- 263 147
+- HM-LC-BlX
+- HM-Sec-Win
+
+Light:
+- HmIP-BSL,
+- HmIP-BSM
+- HmIP-BDT
+- HmIP-FDT
+- HmIP-PDT*
+- HM-LC-Dim1*
+- HM-LC-Dim2*
+- HMW-LC-Dim1*
+- HM-DW-WM
+- HSS-DX
+- 263 132
+- 263 133
+- 263 134
+- HmIPW-DRD3
+- HmIP-DRDI3
+
+Lock
+- HmIP-DLD
+
+Switch
+- HmIP-FSM*
+- HmIP-FSI*
+- HmIP-PS*
+- HmIP-BSL
+- HmIP-DRSI1
+- HmIP-DRSI4
+- HmIPW-DRS*
+
