@@ -1,3 +1,10 @@
+On top the auto generated entities, that should cover nearly every available Homematic device, HAHomematic has the possibility to define custom entities. 
+If a device (listed below) is supported by a custom entity, then the auto-generated entities will no longer be visible in Home Assistant (HA). 
+Instead, the custom entity will use the required entities to support more complex platforms like cover, climate and lock in HA. 
+
+Additional entities could also be defined to be displayed in HA, e.g., a humidity for climate devices. 
+Custom entities will also be used to redefine devices as light instead of a switch, or to be able to enable/disable virtual channels. 
+
 State 24.11.2021
 
 Climate:
