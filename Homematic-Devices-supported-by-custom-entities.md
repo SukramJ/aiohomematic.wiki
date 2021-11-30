@@ -5,9 +5,9 @@ Instead, the custom entity will use the required entities to support more comple
 Additional entities could also be defined to be displayed in HA, e.g., a humidity for climate devices. 
 Custom entities will also be used to redefine devices as light instead of a switch, or to be able to enable/disable virtual channels. 
 
-State 24.11.2021
+State 30.11.2021
 
-Climate:
+## Climate:
 - BC-RT-TRX-CyG*
 - BC-RT-TRX-CyN*
 - BC-TC-C-WM*
@@ -18,14 +18,14 @@ Climate:
 - HmIP-BWTH*
 - HmIP-eTRV*
 - HmIP-HEATING
-- HmIP-STHD
+- HmIP-STH*
 - HmIP-WTH*
-- HmIPW-STHD
+- HmIPW-STH*
 - HmIPW-WTH*
 - Thermostat AA*
 - ZEL STG RM FWT
 
-Cover:
+## Cover:
 - HmIP-BROLL
 - HmIP-FROLL
 - HmIP-BBL
@@ -33,6 +33,8 @@ Cover:
 - HmIP-HDM1
 - HmIP-DRBLI4
 - HmIPW-DRBL4
+- HmIP-MOD-HO
+- HmIP-MOD-TM
 - HM-LC-Bl1*
 - HM-LC-Ja1PBU-FM
 - ZEL STG RM FEP 230V
@@ -40,9 +42,10 @@ Cover:
 - 263 147
 - HM-LC-BlX
 - HM-Sec-Win
+- HMW-LC-Bl1*
 
-Light:
-- HmIP-BSL,
+## Light:
+- HmIP-BSL
 - HmIP-BSM
 - HmIP-BDT
 - HmIP-FDT
@@ -58,10 +61,11 @@ Light:
 - HmIPW-DRD3
 - HmIP-DRDI3
 
-Lock
+## Lock
 - HmIP-DLD
+- HM-Sec-Key*
 
-Switch
+## Switch
 - HmIP-FSM*
 - HmIP-FSI*
 - HmIP-PS*
@@ -69,4 +73,12 @@ Switch
 - HmIP-DRSI1
 - HmIP-DRSI4
 - HmIPW-DRS*
+- HmIP-MOD-OC8
+- HmIP-PCBS
+- HmIP-PCBS2
+- HmIP-PCBS-BAT
+- HmIP-USBSM
 
+## No support for:
+- HmIP-MIO16-PCB : Too much functionality. Device is better supported without custom entities.
+- HmIP-MIOB : Too much functionality. Device is better supported without custom entities.
