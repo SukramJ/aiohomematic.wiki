@@ -1,3 +1,3 @@
 Welcome to the hahomematic wiki!
 
-[Homematic Devices supported by custom entities](https://github.com/danielperna84/hahomematic/wiki/Homematic-Devices-supported-by-custom-entities)
+[Homematic Devices supported by custom entities](https://github.com/danielperna84/hahomematic/wiki/Homematic-Devices-supported-by-custom-entity)
