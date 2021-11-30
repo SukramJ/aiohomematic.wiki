@@ -7,7 +7,7 @@ Custom entities will also be used to redefine devices as light instead of a swit
 
 State 30.11.2021
 
-## Climate:
+## Climate
 - BC-RT-TRX-CyG*
 - BC-RT-TRX-CyN*
 - BC-TC-C-WM*
@@ -25,7 +25,7 @@ State 30.11.2021
 - Thermostat AA*
 - ZEL STG RM FWT
 
-## Cover:
+## Cover
 - HmIP-BROLL
 - HmIP-FROLL
 - HmIP-BBL
@@ -44,7 +44,7 @@ State 30.11.2021
 - HM-Sec-Win
 - HMW-LC-Bl1*
 
-## Light:
+## Light
 - HmIP-BSL
 - HmIP-BSM
 - HmIP-BDT
@@ -79,6 +79,6 @@ State 30.11.2021
 - HmIP-PCBS-BAT
 - HmIP-USBSM
 
-## No support for:
+## No support
 - HmIP-MIO16-PCB : Too much functionality. Device is better supported without custom entities.
 - HmIP-MIOB : Too much functionality. Device is better supported without custom entities.
