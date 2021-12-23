@@ -5,7 +5,7 @@ Instead, the custom entity will use the required entities to support more comple
 Additional entities could also be defined to be displayed in HA, e.g., a humidity for climate devices. 
 Custom entities will also be used to redefine devices as light instead of a switch, or to be able to enable/disable virtual channels. 
 
-State 30.11.2021
+State 23.12.2021
 
 ## Climate
 - BC-RT-TRX-CyG*
@@ -45,8 +45,7 @@ State 30.11.2021
 - HMW-LC-Bl1*
 
 ## Light
-- HmIP-BSL
-- HmIP-BSM
+- HmIP-BSL (colored lights)
 - HmIP-BDT
 - HmIP-FDT
 - HmIP-PDT*
@@ -66,6 +65,7 @@ State 30.11.2021
 - HM-Sec-Key*
 
 ## Switch
+- HmIP-BSM
 - HmIP-FSM*
 - HmIP-FSI*
 - HmIP-PS*
