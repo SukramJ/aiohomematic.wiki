@@ -6,7 +6,6 @@ This is just a copy and paste from const.py to keep it simple:
 WHITELIST_PARAMETERS = ["SMOKE_DETECTOR_ALARM_STATUS"]
 
 # Parameters within the paramsets for which we don't create entities.
-IGNORED_PARAMETERS = [
     "ACTIVITY_STATE",
     "AES_KEY",
     "BOOST_TIME",
@@ -49,10 +48,9 @@ IGNORED_PARAMETERS = [
     "TIME_OF_OPERATION",
     "UPDATE_PENDING",
     "WOCHENPROGRAMM",
-]
+
 
 # Ignore Parameter that end with
-IGNORED_PARAMETERS_WILDCARDS_END = [
     "OVERFLOW",
     "OVERHEAT",
     "OVERRUN",
@@ -61,10 +59,8 @@ IGNORED_PARAMETERS_WILDCARDS_END = [
     "STATUS",
     "SUBMIT",
     "WORKING",
-]
 
 # Ignore Parameter that start with
-IGNORED_PARAMETERS_WILDCARDS_START = [
     "ADJUSTING",
     "ERR_TTM",
     "ERROR",
@@ -74,4 +70,3 @@ IGNORED_PARAMETERS_WILDCARDS_START = [
     "PARTY_STOP",
     "STATUS_FLAG",
     "WEEK_PROGRAM",
-]
