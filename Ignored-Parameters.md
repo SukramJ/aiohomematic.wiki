@@ -3,7 +3,7 @@ This is just a copy and paste from const.py to keep it simple:
 01.01.2022
 
 # Parameters within the paramsets for which we create entities.
-WHITELIST_PARAMETERS = ["SMOKE_DETECTOR_ALARM_STATUS"]
+"SMOKE_DETECTOR_ALARM_STATUS"
 
 # Parameters within the paramsets for which we don't create entities.
     "ACTIVITY_STATE",
