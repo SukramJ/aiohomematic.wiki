@@ -1,12 +1,11 @@
-This is just a copy and paste from const.py to keep it simple:
+This is just a copy and paste from parameter_visibility.py to keep it simple:
 
-01.01.2022
+13.02.2022
 
 # Parameters within the paramsets for which we create entities.
     "SMOKE_DETECTOR_ALARM_STATUS"
 
 # Parameters within the paramsets for which we don't create entities.
-    "ACTIVITY_STATE",
     "AES_KEY",
     "BOOST_TIME",
     "BOOT",
@@ -21,6 +20,7 @@ This is just a copy and paste from const.py to keep it simple:
     "EXTERNAL_CLOCK",
     "FROST_PROTECTION",
     "HUMIDITY_LIMITER",
+    "IDENTIFICATION_MODE_LCD_BACKLIGHT",
     "INCLUSION_UNSUPPORTED_DEVICE",
     "INHIBIT",
     "INSTALL_MODE",
@@ -34,7 +34,6 @@ This is just a copy and paste from const.py to keep it simple:
     "PROCESS",
     "QUICK_VETO_TIME",
     "RAMP_STOP",
-    "RAMP_TIME",
     "RELOCK_DELAY",
     "SECTION",
     "SELF_CALIBRATION",
@@ -46,7 +45,6 @@ This is just a copy and paste from const.py to keep it simple:
     "TEMPERATURE_LIMITER",
     "TEMPERATURE_OUT_OF_RANGE",
     "TIME_OF_OPERATION",
-    "UPDATE_PENDING",
     "WOCHENPROGRAMM",
 
 
