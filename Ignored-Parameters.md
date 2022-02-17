@@ -2,10 +2,10 @@ This is just a copy and paste from parameter_visibility.py to keep it simple:
 
 13.02.2022
 
-# Parameters within the paramsets for which we create entities.
+### Parameters within the paramsets for which we create entities.
     "SMOKE_DETECTOR_ALARM_STATUS"
 
-# Parameters within the paramsets for which we don't create entities.
+### Parameters within the paramsets for which we don't create entities.
     "AES_KEY",
     "BOOST_TIME",
     "BOOT",
@@ -48,7 +48,7 @@ This is just a copy and paste from parameter_visibility.py to keep it simple:
     "WOCHENPROGRAMM",
 
 
-# Ignore Parameter that end with
+### Ignore Parameter that end with
     "OVERFLOW",
     "OVERHEAT",
     "OVERRUN",
@@ -58,7 +58,7 @@ This is just a copy and paste from parameter_visibility.py to keep it simple:
     "SUBMIT",
     "WORKING",
 
-# Ignore Parameter that start with
+### Ignore Parameter that start with
     "ADJUSTING",
     "ERR_TTM",
     "ERROR",
