@@ -5,53 +5,57 @@ Instead, the custom entity will use the required entities to support more comple
 Additional entities could also be defined to be displayed in HA, e.g., a humidity for climate devices. 
 Custom entities will also be used to redefine devices as light instead of a switch, or to be able to enable/disable virtual channels. 
 
-State 23.12.2021
+State 17.02.2022
 
-## Climate
-- BC-RT-TRX-CyG*
-- BC-RT-TRX-CyN*
-- BC-TC-C-WM*
-- HM-CC-RT-DN*
+### Climate
+- BC-RT-TRX-CyG
+- BC-RT-TRX-CyN
+- BC-TC-C-WM
+- HM-CC-RT-DN
 - HM-CC-TC
 - HM-CC-VG-1
 - HM-TC-IT-WM-W-EU
-- HmIP-BWTH*
-- HmIP-eTRV*
+- HmIP-BWTH
+- HmIP-eTRV
 - HmIP-HEATING
-- HmIP-STH*
-- HmIP-WTH*
-- HmIPW-STH*
-- HmIPW-WTH*
-- Thermostat AA*
+- HmIP-STH
+- HmIP-WTH
+- HmIPW-STH
+- HmIPW-WTH
+- Thermostat AA
 - ZEL STG RM FWT
 
-## Cover
+### Cover
 - HmIP-BROLL
 - HmIP-FROLL
 - HmIP-BBL
 - HmIP-FBL
-- HmIP-HDM1
+- HmIP-HDM
 - HmIP-DRBLI4
 - HmIPW-DRBL4
 - HmIP-MOD-HO
 - HmIP-MOD-TM
-- HM-LC-Bl1*
+- HM-LC-Bl1-FM-2
+- HM-LC-Bl1-FM
+- HM-LC-Bl1-PB-FM
+- HM-LC-Bl1-SM-2
+- HM-LC-Bl1-SM
+- HM-LC-Bl1PBU-FM
 - HM-LC-Ja1PBU-FM
 - ZEL STG RM FEP 230V
 - 263 146
 - 263 147
 - HM-LC-BlX
 - HM-Sec-Win
-- HMW-LC-Bl1*
+- HMW-LC-Bl1
 
-## Light
-- HmIP-BSL (colored lights)
+### Light
+- HmIP-BSL
+- HmIPW-WRC6
 - HmIP-BDT
 - HmIP-FDT
-- HmIP-PDT*
-- HM-LC-Dim1*
-- HM-LC-Dim2*
-- HMW-LC-Dim1*
+- HmIP-PDT
+- HMW-LC-Dim1L-DR
 - HM-DW-WM
 - HSS-DX
 - 263 132
@@ -59,26 +63,54 @@ State 23.12.2021
 - 263 134
 - HmIPW-DRD3
 - HmIP-DRDI3
+- HmIP-SCTH230
+- HM-LC-Dim1L-CV-2
+- HM-LC-Dim1L-CV
+- HM-LC-Dim1L-Pl-2
+- HM-LC-Dim1L-Pl-3
+- HM-LC-Dim1L-Pl
+- HM-LC-Dim1PWM-CV-2
+- HM-LC-Dim1PWM-CV
+- HM-LC-Dim1T-CV-2
+- HM-LC-Dim1T-CV
+- HM-LC-Dim1T-DR
+- HM-LC-Dim1T-FM-2
+- HM-LC-Dim1T-FM-LF
+- HM-LC-Dim1T-FM
+- HM-LC-Dim1T-Pl-2
+- HM-LC-Dim1T-Pl-3
+- HM-LC-Dim1T-Pl
+- HM-LC-Dim1TPBU-FM-2
+- HM-LC-Dim1TPBU-FM
+- HM-LC-Dim2L-CV
+- HM-LC-Dim2L-SM-2
+- HM-LC-Dim2L-SM
+- HM-LC-Dim2T-SM-2
+- HM-LC-Dim2T-SM
+- OLIGO.smart.iq.HM
 
-## Lock
+### Lock
 - HmIP-DLD
-- HM-Sec-Key*
+- HM-Sec-Key
 
-## Switch
+### Siren
+- HmIP-ASIR
+
+### Switch
 - HmIP-BSM
-- HmIP-FSM*
-- HmIP-FSI*
-- HmIP-PS*
+- HmIP-FSM
+- HmIP-FSI
+- HmIP-PS
 - HmIP-BSL
 - HmIP-DRSI1
 - HmIP-DRSI4
-- HmIPW-DRS*
+- HmIPW-DRS
 - HmIP-MOD-OC8
 - HmIP-PCBS
 - HmIP-PCBS2
 - HmIP-PCBS-BAT
+- HmIP-SCTH230
 - HmIP-USBSM
-
-## No support
-- HmIP-MIO16-PCB : Too much functionality. Device is better supported without custom entities.
-- HmIP-MIOB : Too much functionality. Device is better supported without custom entities.
+- HmIP-WGC
+- HmIP-WHS2
+- HmIPW-FIO6
