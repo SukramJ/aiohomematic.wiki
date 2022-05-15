@@ -5,3 +5,5 @@ Welcome to the hahomematic wiki!
 [Ignored Parameters](https://github.com/danielperna84/hahomematic/wiki/Ignored-Parameters)
 
 [HowTo's](https://github.com/danielperna84/hahomematic/wiki/Howto's)
+
+[FAQ](https://github.com/danielperna84/hahomematic/wiki/FAQ)
