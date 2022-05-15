@@ -5,7 +5,7 @@ Instead, the custom entity will use the required entities to support more comple
 Additional entities could also be defined to be displayed in HA, e.g., a humidity for climate devices. 
 Custom entities will also be used to redefine devices as light instead of a switch, or to be able to enable/disable virtual channels. 
 
-State 17.02.2022
+State 15.05.2022
 
 ### Climate
 - BC-RT-TRX-CyG
@@ -45,6 +45,7 @@ State 17.02.2022
 - ZEL STG RM FEP 230V
 - 263 146
 - 263 147
+- HM-LC-JaX
 - HM-LC-BlX
 - HM-Sec-Win
 - HMW-LC-Bl1
@@ -87,6 +88,8 @@ State 17.02.2022
 - HM-LC-Dim2L-SM
 - HM-LC-Dim2T-SM-2
 - HM-LC-Dim2T-SM
+- HM-LC-DW-WM
+- HM-LC-RGBW-WM
 - OLIGO.smart.iq.HM
 
 ### Lock
