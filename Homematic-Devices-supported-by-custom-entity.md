@@ -7,6 +7,8 @@ Custom entities will also be used to redefine devices as light instead of a swit
 
 State 15.05.2022
 
+The following items of device types is meant to be wildcards, so a HmIP-PS in the list also includes a HmIP-PSM.
+
 ### Climate
 - BC-RT-TRX-CyG
 - BC-RT-TRX-CyN
