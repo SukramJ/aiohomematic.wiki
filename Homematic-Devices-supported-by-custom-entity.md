@@ -102,6 +102,7 @@ The following items of device types is meant to be wildcards, so a HmIP-PS in th
 - HmIP-ASIR
 
 ### Switch
+- HmIP-BS2 / ELV-SH-BS2
 - HmIP-BSM
 - HmIP-FSM
 - HmIP-FSI
