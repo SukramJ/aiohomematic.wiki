@@ -5,11 +5,12 @@ Instead, the custom entity will use the required entities to support more comple
 Additional entities could also be defined to be displayed in HA, e.g., a humidity for climate devices. 
 Custom entities will also be used to redefine devices as light instead of a switch, or to be able to enable/disable virtual channels. 
 
-State 15.05.2022
+State 17.10.2022
 
-The following items of device types is meant to be wildcards, so a HmIP-PS in the list also includes a HmIP-PSM.
+The following items of device types is meant to include wildcards, so a HmIP-PS in the list also includes a HmIP-PSM and HmIP-PSM-2.
 
 ### Climate
+- ALPHA-IP-RBG
 - BC-RT-TRX-CyG
 - BC-RT-TRX-CyN
 - BC-TC-C-WM
@@ -18,12 +19,12 @@ The following items of device types is meant to be wildcards, so a HmIP-PS in th
 - HM-CC-VG-1
 - HM-TC-IT-WM-W-EU
 - HmIP-BWTH
-- HmIP-eTRV
+- HmIP-eTRV,
 - HmIP-HEATING
 - HmIP-STH
 - HmIP-WTH
 - HmIPW-STH
-- HmIPW-WTH
+- HmIPW-WTH,
 - Thermostat AA
 - ZEL STG RM FWT
 
@@ -43,11 +44,11 @@ The following items of device types is meant to be wildcards, so a HmIP-PS in th
 - HM-LC-Bl1-SM-2
 - HM-LC-Bl1-SM
 - HM-LC-Bl1PBU-FM
+- HM-LC-JaX
 - HM-LC-Ja1PBU-FM
 - ZEL STG RM FEP 230V
 - 263 146
 - 263 147
-- HM-LC-JaX
 - HM-LC-BlX
 - HM-Sec-Win
 - HMW-LC-Bl1
@@ -102,7 +103,8 @@ The following items of device types is meant to be wildcards, so a HmIP-PS in th
 - HmIP-ASIR
 
 ### Switch
-- HmIP-BS2 / ELV-SH-BS2
+- ELV-SH-BS2
+- HmIP-BS2
 - HmIP-BSM
 - HmIP-FSM
 - HmIP-FSI
