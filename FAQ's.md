@@ -1,4 +1,4 @@
-### What is the meaning of this persistant notification "HOMEMATICIP_LOCAL-XmlRPC-Server received no events"?
+### What is the meaning of this persistant notification `HOMEMATICIP_LOCAL-XmlRPC-Server received no events`?
 This integration does not fetch new updates from the CCU, it **receives** state changes and new values for devices from the CCU by the XmlRPC server.
 
 Therefor the integration checks if this mechanism works:
