@@ -1,6 +1,6 @@
 # Collection of HA templates
 
-Pleas add additional tepmlates to support the community.
+Please add additional tepmlates to support the community.
 
 ## split HmIP-SWSD Smoke detector into binary sensors (by @ChristophCaina)
 ### Purpose of this task
