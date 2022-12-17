@@ -1,1 +1,0 @@
-Custom Home Assistant Component for HomeMatic and HomematicIP
