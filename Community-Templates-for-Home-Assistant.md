@@ -1,6 +1,8 @@
-This is a collection of HA templates
+# Collection of HA templates
 
-# split HmIP-SWSD Smoke detector into binary sensors (by @ChristophCaina)
+Pleas add additional tepmlates to support the community.
+
+## split HmIP-SWSD Smoke detector into binary sensors (by @ChristophCaina)
 ### Purpose of this task
 by default, smoke-detectors and similar security devices are binary sensors that only have an "on" and "off" state.
 The HmIP-SWSD is different, because it can provide different states - and therefore it will not be created as a binary sensor - and cannot use state_colors that have been added with HomeAssistant 2022.12.
