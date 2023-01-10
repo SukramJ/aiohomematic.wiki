@@ -68,20 +68,20 @@ _Please note, that the provided entity names needs to be replaced and should mat
             {% endif %}
 ```
 And here the new state colors can be seen:
-1. default, device is idle:
-![grafik](https://user-images.githubusercontent.com/26391061/207897642-190e3247-4393-4070-9795-07c872724c15.png)
+1. default, device is idle:  
+![grafik](https://user-images.githubusercontent.com/26391061/207897642-190e3247-4393-4070-9795-07c872724c15.png)  
 ![grafik](https://user-images.githubusercontent.com/26391061/207898138-21024608-4374-4178-a0f5-668a89cb69f5.png)
 
-2. Active primary alarm (device has detected smoke)
-![grafik](https://user-images.githubusercontent.com/26391061/207897738-c5bd3a3b-95d5-4b49-b256-899178a50250.png)
+2. Active primary alarm (device has detected smoke)  
+![grafik](https://user-images.githubusercontent.com/26391061/207897738-c5bd3a3b-95d5-4b49-b256-899178a50250.png)  
 ![grafik](https://user-images.githubusercontent.com/26391061/207898429-05b327e3-feaa-44c5-974a-2395248702b1.png)
 
-3. Active secondary alarm (another device has detected smoke and triggered the alarm on this device)
-![grafik](https://user-images.githubusercontent.com/26391061/207898359-6007db3a-c3b9-40d1-803a-e00cc2ec1495.png)
+3. Active secondary alarm (another device has detected smoke and triggered the alarm on this device)  
+![grafik](https://user-images.githubusercontent.com/26391061/207898359-6007db3a-c3b9-40d1-803a-e00cc2ec1495.png)  
 ![grafik](https://user-images.githubusercontent.com/26391061/207898458-220af3fe-5a6b-4431-a593-e4a6d6082d8c.png)
 
-4. Active intrusion alarm (device is connected into the security options from homematic)
-![grafik](https://user-images.githubusercontent.com/26391061/207898688-ca8a2e0e-f928-4043-a93e-a761fd16c50f.png)
+4. Active intrusion alarm (device is connected into the security options from homematic)  
+![grafik](https://user-images.githubusercontent.com/26391061/207898688-ca8a2e0e-f928-4043-a93e-a761fd16c50f.png)  
 ![grafik](https://user-images.githubusercontent.com/26391061/207899012-ae087aa2-a06e-476e-a082-9aa3312ab2c1.png)
 
 
