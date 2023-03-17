@@ -1,4 +1,4 @@
-# Integration of three-state window handle sensors HmIP-SRH
+# Integration of three-state window handle sensors HmIP-SRH (by @Lateadapter)
 
 Implementing Homematic type [HmIP-SRH](https://de.elv.com/homematic-ip-fenstergriffsensor-hmip-srh-142800?fs=836058173&c=665) window handle sensors results in some difficulties because the HA environment is expecting binary sensors for window state integration. First tests were done with the „button-card“ as proposed by Ritchi: https://homematic-forum.de/forum/viewtopic.php?f=84&t=73678&hilit=farbe&start=10#p715498
 
