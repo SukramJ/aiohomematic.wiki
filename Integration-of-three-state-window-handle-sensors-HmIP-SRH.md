@@ -113,7 +113,8 @@ Remarks:
 
 
 
-```- sensor:
+```
+- sensor:
   - name: "Fenster-SZ_Test_3"
     state: >
         {% if is_state('sensor.fenster_schlafzimmer_state', 'open') %}
@@ -134,7 +135,8 @@ Remarks:
 ```
 ## case 4:
 
-```- binary_sensor:
+```
+- binary_sensor:
   - name: "Fenster-SZ_Test_3_bin"
     device_class: "window"
     state: >
