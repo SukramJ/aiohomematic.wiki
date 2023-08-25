@@ -1,5 +1,7 @@
 Siren HmIP-ASIR-B1 Device Example
 
+Available Parameters for tone and light can be found here: https://github.com/danielperna84/hahomematic/blob/devel/docs/input_select_helper.md#siren 
+
 # Call Service: siren.turn_on
 Tone only
 
@@ -9,7 +11,5 @@ Tone only
 Tone and or Light
 
 ![grafik](https://github.com/danielperna84/hahomematic/assets/376715/624a3d58-f50f-41f7-8c7f-54cd9ba3ea18)
-
-Available Parameters for tone and light can be found here: https://github.com/danielperna84/hahomematic/blob/devel/docs/input_select_helper.md#siren 
 
 Duration in this instance does control how often the led's will flash.
