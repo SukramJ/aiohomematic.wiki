@@ -52,7 +52,7 @@ _Please note, that the provided entity names needs to be replaced and should mat
           {% endif %}
         device_class: tamper
         state: >
-          {% if states('sensor.rauchwarnmelder_arbeitszimmer_smoke_detector_alarm_status') in ['idle_off', 'secondary_alarm, 'primary_alarm'] %}
+          {% if states('sensor.rauchwarnmelder_arbeitszimmer_smoke_detector_alarm_status') in ['idle_off', 'secondary_alarm', 'primary_alarm'] %}
             off
           {% elif is_state('sensor.rauchwarnmelder_arbeitszimmer_smoke_detector_alarm_status', 'intrusion_alarm') %}
             on
